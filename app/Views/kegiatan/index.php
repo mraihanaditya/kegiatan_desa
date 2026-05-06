@@ -312,7 +312,7 @@
             <li class="nav-item">
                 <a href="/kegiatan" class="active"><i class="bi bi-calendar-event"></i> Kegiatan</a>
             </li>
-            <li class="nav-item">
+            <!-- <li class="nav-item">
                 <a href="#"><i class="bi bi-people"></i> Warga</a>
             </li>
             <li class="nav-item">
@@ -320,14 +320,14 @@
             </li>
             <li class="nav-item">
                 <a href="#"><i class="bi bi-file-earmark-text"></i> Surat</a>
-            </li>
+            </li> -->
         </ul>
 
-        <div class="nav-section-label mt-3">Pengaturan</div>
+        <!-- <div class="nav-section-label mt-3">Pengaturan</div>
         <ul class="list-unstyled mb-0">
             <li class="nav-item"><a href="#"><i class="bi bi-gear"></i> Pengaturan</a></li>
             <li class="nav-item"><a href="#"><i class="bi bi-box-arrow-right"></i> Keluar</a></li>
-        </ul>
+        </ul> -->
     </nav>
 
     <div class="sidebar-footer">
